@@ -47,26 +47,26 @@
       "sizeBytes": 36370011260
     },
     {
-      "titleId": "PPSA28053",
-      "title": "Cricket 26",
+      "titleId": "PPSA94004",
+      "title": "GTA4 PS5 EDITION",
       "createdAt": "2026-12-24T18:59:47.333Z",
       "version": "01.070.000",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/ca23df762c70189c2679933dfa4ca403450ba6b79784704e05abd1a819013565",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d324f9e01d480a4f991699c597694bca07aa4a7e39cdcd849741a29913917e8a",
-      "description": "Format: zstd\nFeaturing the all-new Management Career, a bigger and better Pro Team, in-depth Ashes mode, and expanded control on and off the field from enhanced gameplay and in-depth strategies - Cricket 26 is The Ultimate Showdown. Every Decision Matters! The all-new Management Career has you take command – take a team to the top or the even harder job keep them there! Scout, recruit and develop players, build the best lineup and develop match strategies. Play cricket your way and lead your squad to glory, at home or on the world stage. Step into the Ashes. Experience every moment! Cricket’s biggest rivalry is back, bigger than ever, with an expanded Ashes Mode. Take full control of Australia or England – with team net sessions, press conferences and more bring you a deeper than ever Ashes experience. Collect. Assemble. Dominate! Pro Team is back. More cards, more modes, more challenge. Build your ultimate Pro Team squad and take on the new Centurion multiplayer mode. Build your collection with weekly pack drops, or Auction House to lock down the key players to your success. Create. Share. Play! Unleash your creativity in the Academy. Create and share stadiums, players, bats and full teams, or play and download content from the Cricket 26 community. Control every ball. Master every match! Step up to a whole new level of control with enhanced Gameplay Mechanics, pierce the gaps for quick singles, balance your offence and defence - set strategies to limit run rates or take wickets, score runs quicky or conserve energy in a demanding test match.\nRegion: EUR\nFirmware: 9.xx+\nUpdated: 2026-12-24T18:38:28.259Z",
+      "posterUrl": "https://lizanjadh.github.io/games/GTAIV.jpg",
+      "originalPosterUrl": "https://lizanjadh.github.io/games/GTAIV.jpg",
+      "description": "Format: FPKG\nGTA4 PS5 EDITION\nRegion: EUR\nFirmware: 9.xx+\nUpdated: 2026-12-24T18:38:28.259Z",
       "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
       "downloadLinks": [
         {
-          "name": "zstd · Data",
-          "url": "https://datanodes.to/he3unanqq2cy"
+          "name": "FPKG · Viki",
+          "url": "https://vik1ngf1le.online/f/4i1JWiQPrb"
         },
         {
-          "name": "zstd · Viki",
-          "url": "https://vikingfile.com/f/LqJtmyzlDI"
+          "name": "FPKG · Viki",
+          "url": "https://vik1ngf1le.online/f/4i1JWiQPrb"
         }
       ],
-      "sizeBytes": 73669426545
+      "sizeBytes": 16170000
     }
   ]
 }
