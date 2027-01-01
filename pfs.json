@@ -14,15 +14,19 @@
       "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
       "downloadLinks": [
         {
-          "name": "zstd · Data",
+          "name": "FPKG Versión 1.002.001· FILEKEEPER",
           "url": "https://filekeeper.net/download?f=fgwgsukfsgdp7pz5nx24cna"
         },
         {
-        "name": "FPKG · SHARE",
+        "name": "FPKG Versión 1.002.001· SHARER",
           "url": "https://sharer.sh/Ym9hOSN"
         },
         {
-          "name": "zstd · Viki",
+        "name": "FPKG All DLC Versión 1.002.001· SHARER",
+          "url": "https://sharer.sh/Ym9hOSN"
+        },
+        {
+          "name": "FPK Versión 1.003.01· BLINKUPLOAD",
           "url": "https://blinkupload.com/f/u9JN1poz07tbTEZM"
         }
       ],
